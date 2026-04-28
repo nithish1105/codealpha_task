@@ -1,0 +1,28 @@
+2026-04-27 11:36:47.383260: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Starting Speech Emotion Recognition Server...
+Go to http://127.0.0.1:5000 in your browser.
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+2026-04-27 11:37:09.026648: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+ * Debugger is active!
+ * Debugger PIN: 745-754-300
+Starting Speech Emotion Recognition Server...
+Go to http://127.0.0.1:5000 in your browser.
+Traceback (most recent call last):
+  File "/Users/nithishkumarreddy/Documents/codealpha1/app.py", line 56, in <module>
+    app.run(debug=True, port=5000)
+  File "/opt/miniconda3/envs/ser_env/lib/python3.10/site-packages/flask/app.py", line 662, in run
+    run_simple(t.cast(str, host), port, self, **options)
+  File "/opt/miniconda3/envs/ser_env/lib/python3.10/site-packages/werkzeug/serving.py", line 1116, in run_simple
+    run_with_reloader(
+  File "/opt/miniconda3/envs/ser_env/lib/python3.10/site-packages/werkzeug/_reloader.py", line 453, in run_with_reloader
+    ensure_echo_on()
+  File "/opt/miniconda3/envs/ser_env/lib/python3.10/site-packages/werkzeug/_reloader.py", line 433, in ensure_echo_on
+    termios.tcsetattr(sys.stdin, termios.TCSANOW, attributes)
+termios.error: (4, 'Interrupted system call')

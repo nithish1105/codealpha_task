@@ -1,0 +1,41 @@
+2026-04-27 12:17:01.856781: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Pre-loading model and JIT functions to prevent deadlocks...
+Starting Speech Emotion Recognition Server...
+Go to http://127.0.0.1:5001 in your browser.
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [27/Apr/2026 12:18:51] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:20:07] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:20:11] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:20:13] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:20:37] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:20:51] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:21:02] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:21:15] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:22:27] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:22:34] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:22:54] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 12:22:56] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:17:48] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:17:52] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:17:53] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:23:03] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:23:05] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:23:06] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:23:20] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:23:24] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:23:33] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:23:43] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:23:47] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 15:24:22] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 19:10:47] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 21:02:54] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 21:03:01] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 21:04:21] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 21:04:36] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 21:09:36] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 21:09:53] "POST /predict HTTP/1.1" 200 -
